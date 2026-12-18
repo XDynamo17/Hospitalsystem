@@ -1,0 +1,52 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background: url('/images/cover1.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.hospital-navbar {
+    background: rgba(13, 110, 253, 0.35);
+    backdrop-filter: blur(6px);
+}
+
+.page-wrapper {
+    min-height: calc(100vh - 56px);
+}
+
+.home-hero-container {
+    min-height: calc(100vh - 56px);
+}
+
+.hero-card {
+    background: rgba(33, 37, 41, 0.55);
+    backdrop-filter: blur(4px);
+    max-width: 850px;
+    width: 100%;
+}
+
+.page-title {
+    color: #1f2937;
+    text-shadow: 0 1px 4px rgba(255, 255, 255, 0.8);
+}
+
+.doctor-card {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.doctor-img {
+    height: 260px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.booking-card {
+    max-width: 720px;
+    border-radius: 10px;
+    background: #ffffff;
+}

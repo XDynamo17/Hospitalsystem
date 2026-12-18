@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\bin",
+    "\\bin\\Release",
+    "\\Controllers",
+    "\\Data",
+    "\\Models",
+    "\\obj",
+    "\\obj\\Release",
+    "\\obj\\Release\\net10.0",
+    "\\Views",
+    "\\wwwroot"
+  ],
+  "PreviewInSolutionExplorer": false
+}

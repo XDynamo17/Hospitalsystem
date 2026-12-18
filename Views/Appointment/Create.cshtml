@@ -1,0 +1,37 @@
+@model Appointment
+
+@{
+    ViewData["Title"] = "Book Appointment";
+}
+
+<div class="container py-5 d-flex justify-content-center">
+    <div class="card shadow-lg border-0 p-4 booking-card w-100">
+        <h3 class="text-center fw-bold mb-4">Make Appointment with @ViewBag.DoctorName</h3>
+
+        <form asp-controller="Appointment" asp-action="Create" method="post">
+            <input type="hidden" asp-for="DoctorId" />
+
+            <div class="mb-3">
+                <label asp-for="PatientName" class="form-label">Patient Name</label>
+                <input asp-for="PatientName" class="form-control" required />
+                <span asp-validation-for="PatientName" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="AppointmentDate" class="form-label">Appointment Date</label>
+                <input asp-for="AppointmentDate" type="date" class="form-control" required />
+                <span asp-validation-for="AppointmentDate" class="text-danger"></span>
+            </div>
+
+            <div class="mb-4">
+                <label asp-for="AppointmentTime" class="form-label">Appointment Time</label>
+                <input asp-for="AppointmentTime" type="time" class="form-control" required />
+                <span asp-validation-for="AppointmentTime" class="text-danger"></span>
+            </div>
+
+            <div class="text-center">
+                <button type="submit" class="btn btn-success px-4 py-2">Save Appointment</button>
+            </div>
+        </form>
+    </div>
+</div>
